@@ -7,7 +7,7 @@ int main()
     char str[100];
 
     printf("Enter a string:\n");
-    scanf("%99s", str);
+    scanf("%s", str);
 
     len = strlen(str);
 
